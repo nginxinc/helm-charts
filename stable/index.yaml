@@ -2417,6 +2417,16 @@ entries:
     version: 0.1.0
   nim:
   - apiVersion: v2
+    appVersion: 2.25.2
+    created: "2026-12-09T10:33:16.09263776Z"
+    description: A Helm chart for NGINX Instance Manager
+    digest: 832108ccdeb0d9f289c14dac686da9ca263002dc3efc12bc3bd23c904850ae59
+    name: nim
+    type: application
+    urls:
+    - https://helm.nginx.com/stable/nim-2.5.2.tgz
+    version: 2.5.2
+  - apiVersion: v2
     appVersion: 2.25.1
     created: "2026-11-23T17:25:28.929753446Z"
     description: A Helm chart for NGINX Instance Manager
